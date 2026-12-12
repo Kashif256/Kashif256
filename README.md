@@ -20,7 +20,7 @@ I'm a final-year B.E. Computer Science and Engineering student interested in Dat
 - 📊 Interested in Data Analytics and visualization.
 - 🧪 Experienced in manual software testing.
 - 💻 Enjoy building practical projects.
-- 🤝 Vice-President of the Student Guidance Council.
+- 🤝 Vice-President of the Student Guidance Cell.
 
 ### 💼 Experience
 
@@ -93,9 +93,9 @@ Python practice, data analysis and exploratory data analysis.
 
 ## 🏆 Activities & Achievements
 
-- Vice-President – Student Guidance Council
+- Vice-President – Student Guidance Cell & COC Moderator
 - Smart India Hackathon Participant
-- Build With India Hackathon Participant
+- Got 1st prize in college mini project
 - Technical event organizer
 
 ---
@@ -109,7 +109,7 @@ Python practice, data analysis and exploratory data analysis.
   <a href="YOUR_LINKEDIN_URL">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="mailto:YOUR_EMAIL">
+  <a href="kashifulhaq751@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
 </p>
